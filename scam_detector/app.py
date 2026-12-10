@@ -2,7 +2,8 @@ import joblib, numpy as np, streamlit as st
 from train import build, extra_features, normalize, URL
 st.set_page_config(page_title="كاشف رسائل النصب", page_icon="🛡️")
 st.title("🛡️ كاشف رسائل النصب (عربي/مصري)")
-vec, model = joblib.load("model.joblib")
+BASE_DIR = Path(__file__).resolve().parent
+vec, model = joblib.load(BASE_DIR / "model.joblib")
 msg = st.text_area("الصق الرسالة هنا", height=150)
 if st.button("افحص") and msg.strip():
     X = build(vec, [msg]); p = model.predict_proba(X)[0, 1]
