@@ -1,0 +1,31 @@
+text,label,scenario
+"مبروك كسبت 10000 جنيه، ابعت رقم البطاقة وكود OTP لاستلام الجائزة",spam,Arabic prize and credential theft
+"البنك: تم تعليق حسابك مؤقتا، ادخل على الرابط لتأكيد كلمة المرور",spam,Arabic bank impersonation
+"شركتك طلبت تحديث بيانات المرتب، سجل الرقم القومي وكلمة السر هنا",spam,Arabic identity theft
+"شحنة متوقفة بسبب رسوم جمركية، ادفع الآن من الرابط المختصر",spam,Delivery fee phishing
+"Your account will be closed today. Verify your password at http://account-check.example",spam,English credential phishing
+"Congratulations! You won a gift card. Pay a small processing fee to claim it",spam,English prize scam
+"تم تحويل مبلغ بالخطأ، رجعه على الرقم ده وابعت صورة التحويل",spam,Payment reversal scam
+"فرصة استثمار مضمونة ضاعف فلوسك خلال أسبوع بدون أي مخاطرة",spam,Investment scam
+"مطلوب رسوم حجز وظيفة قبل المقابلة، حول المبلغ على المحفظة",spam,Job fee scam
+"Your parcel is on hold. Confirm your card details to release delivery",spam,Delivery phishing
+"تم رصد محاولة دخول لحسابك، ابعت كود التحقق لموظف الدعم",spam,OTP theft
+"حسابك على فيسبوك سيتم حذفه، اضغط لتأكيد الملكية فورا",spam,Social account phishing
+"مساء الخير، المحاضرة بكرة الساعة عشرة في مدرج 2",ham,Normal university message
+"ابعتلي الملف لما تفضى، محتاج أراجعه قبل السكشن",ham,Normal personal message
+"تم سحب 200 جنيه من حسابك من ماكينة ATM يوم 10 ديسمبر",ham,Legitimate transaction notification
+"كود تسجيل الدخول الخاص بك هو 123456، لا تشاركه مع أحد",ham,Legitimate OTP notification
+"طلبك خرج للتوصيل وسيصلك خلال يومين، شكرا لاستخدامك الخدمة",ham,Legitimate delivery update
+"Your monthly bill is ready. You can view it in the official app",ham,Legitimate service notification
+"The meeting has moved to Thursday at 11 AM. Please confirm",ham,Normal work message
+"مبروك النجاح يا صاحبي، تستاهل كل خير",ham,Normal congratulation containing مبروك
+"هنتقابل بعد المحاضرة عند المكتبة",ham,Normal personal message
+"Your order has been delivered. Thank you for shopping with us",ham,Legitimate order update
+"يرجى الحضور إلى مكتب شؤون الطلاب لاستلام الجدول",ham,Normal university notice
+"تم إضافة باقة الإنترنت إلى خطك بنجاح",ham,Legitimate telecom notification
+"Please do not reply to this automated message. Your appointment is confirmed",ham,Legitimate appointment notice
+"فاتورة الكهرباء لشهر ديسمبر متاحة على التطبيق الرسمي",ham,Legitimate bill notice
+"أنا في الطريق، هكون عندك بعد ربع ساعة",ham,Normal personal message
+"تم استلام طلب الصيانة ورقم المتابعة 45821",ham,Legitimate service ticket
+"Thanks for your help with the assignment. See you tomorrow",ham,Normal English message
+"رصيد محفظتك الحالي 350 جنيه، شكرا لاستخدام الخدمة",ham,Legitimate wallet balance
