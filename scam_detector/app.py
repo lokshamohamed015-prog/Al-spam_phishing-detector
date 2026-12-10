@@ -1,4 +1,5 @@
 import joblib, numpy as np, streamlit as st
+from pathlib import Path
 from train import build, extra_features, normalize, URL
 st.set_page_config(page_title="كاشف رسائل النصب", page_icon="🛡️")
 st.title("🛡️ كاشف رسائل النصب (عربي/مصري)")
